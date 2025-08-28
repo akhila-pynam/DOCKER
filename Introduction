@@ -1,0 +1,35 @@
+DOCKER :
+
+Tags -> To Know Versions Of Our Docker Image 
+Image -> It Has Unique I'd , Name Etc
+
+COMMANDS :
+
+To Pull Image :
+docker pull IMAGE_NAME
+
+To See All Images :
+docker images
+
+To Build Image Container :
+docker run IMAGE_NAME
+
+To run Interactive Mode :
+// Interactive Mode - Access The Container Terminal Which Helps Input Or Output
+
+docker run -it IMAGE_NAME
+
+To Start/Restart a Container :
+docker start CONT_NAME or CONT_ID
+
+To Stop :
+docker stop CONT_NAME or CONT_ID
+
+
+// Always Remember! If We Need To Delete The Image, 1st We Need To Delete the Container.
+Remove/Destroy Conainer :
+docker rm CONT_NAME
+
+Remove/Destroy Image :
+docker rmi IMAGE_NAME
+
